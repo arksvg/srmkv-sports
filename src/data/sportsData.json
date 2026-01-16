@@ -1,0 +1,118 @@
+[
+  
+  {
+    "id": 8,
+    "title": "Ball Badminton",
+    "image": "https://images.unsplash.com/photo-1738567802383-1bfcfd80bd74?q=80&w=717&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "videoUrl": "https://www.youtube.com/embed/mx1CMld8SSU?si=IQD757dRJN3-Y6Kv",
+ "description": "Ball Badminton is a fast-paced outdoor racket sport played with a yellow woolen ball instead of a shuttlecock. It is usually played on a rectangular court divided by a net and requires high levels of agility, stamina, and teamwork. The sport emphasizes quick reflexes, powerful shots, and continuous movement. Ball Badminton is popular in India, especially in southern states, and is played at school, college, and national levels.",
+    "rules": [
+  "Each team consists of 5 players on the court.",
+  "The match is played using a woolen ball instead of a shuttlecock.",
+  "The game is played on a rectangular court divided by a net.",
+  "Points are scored on every rally, irrespective of which team serves.",
+  "The ball must be hit over the net using a racket and should land within the opponent’s court.",
+  "A team wins a set by reaching 35 points, and the match is usually played in best-of-three sets.",
+  "Players must rotate positions after winning back the serve."
+]
+
+  },
+  {
+    "id": 1,
+    "title": "Cricket",
+    "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/AqtpNkMvj5Y",
+    "description": "Cricket is an outdoor bat-and-ball team sport played between two teams of eleven players. It requires coordination, strategic planning, and teamwork. The game improves focus and decision-making skills. Cricket is widely played in schools, colleges, and international arenas.",
+    "rules": [
+      "Each team has 11 players.",
+      "Matches are played in innings.",
+      "Runs are scored by hitting the ball and running between wickets.",
+      "Batters can be dismissed in several ways such as bowled or caught.",
+      "The team with the highest runs wins."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Football",
+    "image": "https://media.istockphoto.com/id/813818990/photo/soccer-football-on-the-green-grass-of-soccer-field.webp?a=1&s=612x612&w=0&k=20&c=IbmWuGmZYFEOnc8DOHkR1_lXiSnpQX3kXm6c99fFfu8=",
+    "videoUrl": "https://www.youtube.com/embed/oPtXLmHOKEw?si=oQSlS55sKyelGd4a",
+    "description": "Football is a popular outdoor team sport played with a spherical ball. It builds stamina, speed, and teamwork. The game requires high physical fitness and coordination. Football promotes discipline and sportsmanship.",
+    "rules": [
+      "Each team has 11 players including a goalkeeper.",
+      "Match duration is 90 minutes.",
+      "Only the goalkeeper can use hands inside the penalty area.",
+      "A goal is scored when the ball crosses the goal line.",
+      "The team with more goals wins."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Hockey",
+    "image": "https://media.istockphoto.com/id/494130606/photo/hockey-player-in-a-field.jpg?s=1024x1024&w=is&k=20&c=6CVVVDyrZL6_ldZQdNLf6LjfEE6-6F9PFUZ9gbtse4E=",
+    "videoUrl": "https://www.youtube.com/embed/oPtXLmHOKEw?si=oQSlS55sKyelGd4a",
+    "description": "Hockey is a fast-paced outdoor sport played using sticks and a ball. It demands agility, endurance, and teamwork. Players must control the ball while moving quickly. Hockey holds national importance in India.",
+    "rules": [
+      "Each team has 11 players.",
+      "The ball is hit using the flat side of the stick.",
+      "Goals are scored by hitting the ball into the net.",
+      "Dangerous play is penalized.",
+      "The team with the most goals wins."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Athletics",
+    "image": "https://media.istockphoto.com/id/184629980/photo/racers-at-the-start-line-on-a-track.jpg?s=1024x1024&w=is&k=20&c=bqi1d9O0uLBmjUFirSUBvdI7-VJ5i_c4HWP3DUMw_wQ=",
+    "videoUrl": "https://www.youtube.com/embed/wNbA7zcnjGg?si=DL-I_TQkg5vyTvcX",
+    "description": "Athletics includes outdoor track and field events such as running, jumping, and throwing. It builds strength, speed, and endurance. The sport develops discipline and physical fitness. Athletics forms the base of many sports.",
+    "rules": [
+      "Includes track and field events.",
+      "False starts may lead to disqualification.",
+      "Athletes must stay within lanes.",
+      "Distances and heights are measured accurately.",
+      "Rules vary by event."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Basketball",
+    "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/oyjYgmsM00Q?si=Zr4qYauta0_Hgstl",
+    "description": "Basketball is played outdoors on courts with two teams. It requires speed, agility, and teamwork. Players score points by shooting the ball into the hoop. The game improves coordination and stamina.",
+    "rules": [
+      "Each team has 5 players.",
+      "Players must dribble while moving.",
+      "Points are scored by baskets.",
+      "Fouls lead to free throws.",
+      "Team with highest score wins."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Volleyball",
+    "image": "https://images.unsplash.com/photo-1592656094267-764a45160876?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/907TGg-CXYc?si=V6FfF572PG_ypx6q",
+    "description": "Volleyball is an outdoor team sport played across a net. It focuses on coordination, communication, and timing. Players perform serves, spikes, and blocks. Volleyball builds team spirit and reflexes.",
+    "rules": [
+      "Each team has 6 players.",
+      "Maximum of 3 touches per team.",
+      "The ball must not be held.",
+      "Players rotate after winning serve.",
+      "Points are scored on every rally."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Tennis",
+    "image": "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&q=80&w=800",
+    "videoUrl": "https://www.youtube.com/embed/1P_Das6OjAk?si=qhWUdjy609-wnyb5",
+    "description": "Tennis is an outdoor racket sport played individually or in doubles. It improves agility, reflexes, and focus. Players use strategic shot placement to win points. Tennis develops physical and mental strength.",
+    "rules": [
+      "Ball must cross the net into opponent’s court.",
+      "Matches are played in sets.",
+      "Points are scored when opponent fails to return.",
+      "Ball must land within boundaries.",
+      "Serve alternates after each game."
+    ]
+  }
+]
